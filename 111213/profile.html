@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAWIXCommunity – Профиль</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+  <section id="profile-screen" class="screen active">
+    <div class="profile-card">
+      <div class="profile-header">
+        <img src="assets/avatar.svg" class="profile-avatar" alt="Аватар">
+        <div>
+          <div class="profile-name">Арсений Макаревич</div>
+          <div class="profile-desc">адвокат, компания “Закон+”</div>
+        </div>
+        <button class="edit-btn" data-switch="edit-screen">✎</button>
+      </div>
+      <nav class="profile-menu">
+        <button data-switch="profile-screen">Профиль</button>
+        <button data-switch="pay-screen">Платежные методы</button>
+        <button data-switch="policy-screen">Политика конфиденциальности</button>
+        <button data-switch="settings-screen">Настройки</button>
+        <button data-switch="help-screen">Помощь</button>
+        <button class="profile-logout">Выйти</button>
+      </nav>
+    </div>
+  </section>
+  <section id="edit-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="profile-screen">←</button>Редактировать профиль</div>
+    <form class="edit-form">
+      <label>ФИО<input type="text" placeholder="Арсений Макаревич"></label>
+      <label>Номер телефона<input type="text" placeholder="+375 (29) 777-77-77"></label>
+      <label>Email<input type="email" placeholder="arseniy@lawexmp.com"></label>
+      <label>Дата рождения<input type="text" placeholder="ДД / ММ / ГГГГ"></label>
+      <button type="submit" class="primary">Сохранить</button>
+    </form>
+  </section>
+  <section id="settings-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="profile-screen">←</button>Настройки</div>
+    <div class="settings-list">
+      <button data-switch="notif-screen">Уведомления</button>
+      <button data-switch="password-screen">Мой пароль</button>
+      <button>Удалить аккаунт</button>
+    </div>
+  </section>
+  <section id="notif-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="settings-screen">←</button>Уведомления</div>
+    <form class="notif-form">
+      <label><span>Входящие уведомления</span><input type="checkbox" checked></label>
+      <label><span>Звук</span><input type="checkbox"></label>
+      <label><span>Входящие звонки</span><input type="checkbox" checked></label>
+      <label><span>Вибрация</span><input type="checkbox"></label>
+      <label><span>Скидки, предложения</span><input type="checkbox"></label>
+      <label><span>Оплата</span><input type="checkbox" checked></label>
+    </form>
+  </section>
+  <section id="password-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="settings-screen">←</button>Пароль</div>
+    <form class="password-form">
+      <label>Ваш пароль<input type="password" placeholder="********"></label>
+      <label>Новый пароль<input type="password" placeholder="********"></label>
+      <label>Повторите пароль<input type="password" placeholder="********"></label>
+      <button type="submit" class="primary">Сохранить</button>
+      <a href="#" class="forgot" data-switch="forgot-screen">Забыли пароль?</a>
+    </form>
+  </section>
+  <section id="policy-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="profile-screen">←</button>Политика конфиденциальности</div>
+    <div class="policy-text">
+      <b>Политика конфиденциальности</b>
+      <ol>
+        <li>Ваши данные защищены, мы используем только безопасное хранение.</li>
+        <li>Передача данных третьим лицам не допускается.</li>
+        <li>Все действия в приложении защищаются шифрованием.</li>
+        <li>Вы можете удалить свои данные в любой момент.</li>
+      </ol>
+    </div>
+  </section>
+  <section id="help-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="profile-screen">←</button>Помощь</div>
+    <div class="help-tabs">
+      <button class="active">Вопросы</button><button>Связь</button>
+    </div>
+    <div class="help-section questions">
+      <div class="faq-item">Как восстановить пароль? — <span>Через форму “Забыли пароль?”</span></div>
+      <div class="faq-item">Как изменить e-mail? — <span>В профиле, через редактирование</span></div>
+      <div class="faq-item">Как связаться с оператором? — <span>Через вкладку "Связь"</span></div>
+    </div>
+    <div class="help-section contacts" style="display:none;">
+      <div>Связь с оператором:</div>
+      <ul>
+        <li>Веб-Сайт</li>
+        <li>Whatsapp</li>
+        <li>Facebook</li>
+        <li>Instagram</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Общий слайдер на странице -->
+  <div class="swiper mySwiper" style="margin-top:20px;">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide demo-card">1</div>
+      <div class="swiper-slide demo-card">2</div>
+      <div class="swiper-slide demo-card">3</div>
+      <div class="swiper-slide demo-card">4</div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+  <script src="js/navigation.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

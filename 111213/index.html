@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAWIXCommunity – Вход/Регистрация</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+  <!-- Главная -->
+  <section id="main-screen" class="screen active">
+    <div class="logo-block">
+      <img src="assets/logo.svg" alt="LAWIX">
+      <div class="main-label">LAWIX</div>
+    </div>
+    <button class="primary" data-switch="login-screen">Войти/Регистрация</button>
+  </section>
+
+  <!-- Экран Входа -->
+  <section id="login-screen" class="screen">
+    <div class="logo-block small"><img src="assets/logo.svg" alt="LAWIXCommunity"><span>LAWIX<span class="sub-brand">Community</span></span></div>
+    <form class="login-form">
+      <label>Номер телефона или email<input type="text" placeholder="example@email.com"></label>
+      <label>Пароль<input type="password" placeholder="********"></label>
+      <button type="submit" class="primary">Вход</button>
+      <button type="button" class="secondary" data-switch="register-screen">Регистрация</button>
+      <a href="#" class="forgot" data-switch="forgot-screen">Забыли пароль?</a>
+    </form>
+    <button type="button" class="secondary back" data-switch="main-screen">← На главную</button>
+  </section>
+
+  <!-- Экран Регистрации -->
+  <section id="register-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="login-screen">←</button>Регистрация</div>
+    <form class="register-form">
+      <label>ФИО<input type="text" placeholder="Иванов Иван Иванович"></label>
+      <label>Email<input type="email" placeholder="example@email.com"></label>
+      <label>Пароль<input type="password" placeholder="********"></label>
+      <label>Номер телефона<input type="text" placeholder="+7 900 000 00-00"></label>
+      <label>Дата Рождения<input type="text" placeholder="ДД / ММ / ГГГГ"></label>
+      <button type="submit" class="primary">Зарегистрироваться</button>
+    </form>
+    <button type="button" class="secondary back" data-switch="login-screen">← К входу</button>
+  </section>
+
+  <!-- Экран Забыли пароль -->
+  <section id="forgot-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="login-screen">←</button>Новый пароль</div>
+    <form class="forgot-form">
+      <label>Пароль<input type="password" placeholder="Новый пароль"></label>
+      <label>Повторите пароль<input type="password" placeholder="Повторите пароль"></label>
+      <button type="submit" class="primary">Сохранить новый пароль</button>
+    </form>
+    <button type="button" class="secondary back" data-switch="login-screen">← К входу</button>
+  </section>
+
+  <!-- Общий слайдер на странице -->
+  <div class="swiper mySwiper" style="margin-top:20px;">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide demo-card">1</div>
+      <div class="swiper-slide demo-card">2</div>
+      <div class="swiper-slide demo-card">3</div>
+      <div class="swiper-slide demo-card">4</div>
+      <div class="swiper-slide demo-card">5</div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+  <script src="js/navigation.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

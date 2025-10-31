@@ -1,0 +1,8 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="40" cy="40" r="38" stroke="#E0A236" stroke-width="4" fill="#131E3A"/>
+  <rect x="28" y="50" width="25" height="6" fill="#E0A236"/>
+  <rect x="28" y="40" width="25" height="4" fill="#E0A236"/>
+  <rect x="32" y="36" width="17" height="4" fill="#E0A236"/>
+  <rect x="36" y="24" width="9" height="12" fill="#E0A236"/>
+  <text x="40" y="68" fill="#fff" font-size="14" font-family="Arial" alignment-baseline="middle" text-anchor="middle">LAWIX</text>
+</svg>

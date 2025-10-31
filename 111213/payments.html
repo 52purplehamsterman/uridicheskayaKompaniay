@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAWIXCommunity – Оплата</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+  <section id="pay-method-screen" class="screen active">
+    <div class="nav-head">Платёжный метод</div>
+    <div class="pay-methods-list">
+      <button class="pay-card-btn" data-switch="add-card-screen"><img src="assets/payment.svg"/><span>Добавить карту</span></button>
+      <div class="pay-methods-other">
+        <button class="pay-card-btn"><img src="assets/apple-pay.svg"/><span>Apple Pay</span></button>
+        <button class="pay-card-btn"><img src="assets/google-pay.svg"/><span>Google Pay</span></button>
+        <button class="pay-card-btn"><img src="assets/paypal.svg"/><span>PayPal</span></button>
+      </div>
+    </div>
+  </section>
+  <section id="add-card-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="pay-method-screen">←</button>Добавление карты</div>
+    <div class="card-mockup">
+      <div class="card-chip"></div>
+      <div class="card-number">0000 0000 0000 0000</div>
+      <div class="card-holder">Держатель: <span>John Doe</span></div>
+      <div class="card-expiry">Срок: <span>04/28</span>  CVV: <span>0000</span></div>
+    </div>
+    <form class="add-card-form">
+      <label>Имя держателя<input type="text" placeholder="John Doe"></label>
+      <label>Номер карты<input type="text" placeholder="0000 0000 0000 0000"></label>
+      <label>Срок действия<input type="text" placeholder="MM/YY"></label>
+      <label>CVV<input type="text" placeholder="123"></label>
+      <button type="submit" class="primary" data-switch="success-screen">Сохранить</button>
+    </form>
+  </section>
+  <section id="success-screen" class="screen">
+    <div class="success-icon"><svg width="90" height="90" viewBox="0 0 90 90"><circle cx="45" cy="45" r="42" fill="#222a44" stroke="#e0a236" stroke-width="5"/><polyline points="30,56 45,70 66,38" fill="none" stroke="#e0a236" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="success-text">Успешно<br>Карта добавлена</div>
+    <button class="primary">Далее</button>
+  </section>
+
+  <!-- Общий слайдер на странице -->
+  <div class="swiper mySwiper" style="margin-top:20px;">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide demo-card">1</div>
+      <div class="swiper-slide demo-card">2</div>
+      <div class="swiper-slide demo-card">3</div>
+      <div class="swiper-slide demo-card">4</div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+  <script src="js/navigation.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

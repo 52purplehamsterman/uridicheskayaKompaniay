@@ -1,0 +1,80 @@
+<!DOCTYPE html>10
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAWIXCommunity – Главная</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+  <!-- Домашняя панель -->
+  <section id="home-screen" class="screen active">
+    <header class="home-header">
+      <div class="home-top-bar">
+        <span>Добро пожаловать!</span>
+        <button class="avatar-btn" data-switch="spec-screen">
+          <img src="assets/avatar.svg" alt="avatar"/>
+        </button>
+      </div>
+      <div class="home-date">30 октября 2025, четверг</div>
+    </header>
+    <div class="schedule-box">
+      <div class="schedule-item">
+        <div class="sched-time">10:00</div>
+        <div class="sched-desc">Александр Иванов<br>Переговоры</div>
+      </div>
+      <div class="schedule-item">
+        <div class="sched-time">12:00</div>
+        <div class="sched-desc">Павел Николаев<br>Суд</div>
+      </div>
+      <div class="schedule-item">
+        <div class="sched-time">15:00</div>
+        <div class="sched-desc">Другое мероприятие</div>
+      </div>
+    </div>
+
+    <!-- Swiper Slider: карточки 300x400 -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide demo-card">1</div>
+        <div class="swiper-slide demo-card">2</div>
+        <div class="swiper-slide demo-card">3</div>
+        <div class="swiper-slide demo-card">4</div>
+        <div class="swiper-slide demo-card">5</div>
+        <div class="swiper-slide demo-card">6</div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-scrollbar"></div>
+    </div>
+
+    <nav class="bottom-nav">
+      <button class="nav-btn active"><span>Главная</span></button>
+      <button class="nav-btn" data-switch="spec-screen"><span>Специализация</span></button>
+      <button class="nav-btn"><span>Профиль</span></button>
+    </nav>
+  </section>
+  <!-- Экран специализации -->
+  <section id="spec-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="home-screen">←</button>Специализация</div>
+    <div class="spec-search"><input type="text" placeholder="Поиск..."/></div>
+    <div class="spec-grid">
+      <button class="spec-item"><img src="assets/doc.svg" alt="Документы"/><span>Документы</span></button>
+      <button class="spec-item"><img src="assets/people.svg" alt="Клиенты"/><span>Клиенты</span></button>
+      <button class="spec-item"><img src="assets/judge.svg" alt="Суды"/><span>Суды</span></button>
+      <button class="spec-item"><img src="assets/law.svg" alt="Право"/><span>Право</span></button>
+      <button class="spec-item"><img src="assets/deal.svg" alt="Сделки"/><span>Сделки</span></button>
+      <button class="spec-item"><img src="assets/tools.svg" alt="Инструменты"/><span>Инструменты</span></button>
+      <button class="spec-item"><img src="assets/payment.svg" alt="Оплата"/><span>Оплата</span></button>
+      <button class="spec-item"><img src="assets/help.svg" alt="Помощь"/><span>Помощь</span></button>
+      <button class="spec-item"><img src="assets/more.svg" alt="Еще"/><span>Еще</span></button>
+    </div>
+  </section>
+  <script src="js/navigation.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

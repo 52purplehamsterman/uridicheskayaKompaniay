@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAWIXCommunity – Планирование</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+  <section id="planning-screen" class="screen active">
+    <div class="nav-head">Планирование</div>
+    <div class="task-list">
+      <div class="task-item">
+        <div class="task-title" data-switch="chat-screen">Переговоры с Ивановым</div>
+        <div class="task-meta">30 октября, 10:00</div>
+      </div>
+      <div class="task-item">
+        <div class="task-title" data-switch="chat-screen">Суд по делу Николаева</div>
+        <div class="task-meta">30 октября, 12:00</div>
+      </div>
+      <div class="task-item">
+        <div class="task-title" data-switch="chat-screen">Другое мероприятие</div>
+        <div class="task-meta">30 октября, 15:00</div>
+      </div>
+    </div>
+    <nav class="bottom-nav">
+      <button class="nav-btn active"><span>Планы</span></button>
+      <button class="nav-btn" data-switch="departments-screen"><span>Отделения</span></button>
+    </nav>
+  </section>
+  <section id="chat-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="planning-screen">←</button>Чат с клиентом</div>
+    <div class="chat-area">
+      <div class="msg-row">
+        <div class="msg msg-in">Добрый день! Ожидаю вас в суде по делу #2314</div>
+      </div>
+      <div class="msg-row right">
+        <div class="msg msg-out">Добрый день! Уже подъехал.</div>
+      </div>
+      <div class="msg-row">
+        <div class="msg msg-in">Вход через главный вход. Увидимся!</div>
+      </div>
+      <div class="msg-row right">
+        <div class="msg msg-out">Спасибо!</div>
+      </div>
+      <div class="chat-time">12:40</div>
+    </div>
+    <div class="chat-input-box">
+      <input type="text" placeholder="Написать сообщение..."/>
+      <button class="send-btn">⟶</button>
+    </div>
+  </section>
+  <section id="departments-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="planning-screen">←</button>Отделения</div>
+    <div class="departments-list">
+      <div class="dep-item" data-switch="info-screen"><img src="assets/avatar.svg" class="dep-avatar" alt=""><div class="dep-info"><b>Уголовное право</b><span>3 адвоката</span></div></div>
+      <div class="dep-item" data-switch="info-screen"><img src="assets/avatar.svg" class="dep-avatar" alt=""><div class="dep-info"><b>Международное право</b><span>1 адвокат</span></div></div>
+      <div class="dep-item" data-switch="info-screen"><img src="assets/avatar.svg" class="dep-avatar" alt=""><div class="dep-info"><b>Семейное право</b><span>2 адвоката</span></div></div>
+    </div>
+  </section>
+  <section id="info-screen" class="screen">
+    <div class="nav-head"><button class="back" data-switch="departments-screen">←</button>Информация</div>
+    <div class="info-card">
+      <div class="info-title">Адвокат</div>
+      <div class="info-map"><!-- тут будет карта --><div class="map-placeholder">[карта]</div></div>
+      <div class="info-block">Адрес: <b>ул. Булгакова, д. 7</b></div>
+      <div class="info-block">График: <b>09:00–20:00</b></div>
+      <div class="info-block">Рейтинг: <b>4.8</b></div>
+      <button class="primary">Добавить в избранное</button>
+    </div>
+  </section>
+
+  <!-- Общий слайдер на странице -->
+  <div class="swiper mySwiper" style="margin-top:20px;">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide demo-card">1</div>
+      <div class="swiper-slide demo-card">2</div>
+      <div class="swiper-slide demo-card">3</div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+  <script src="js/navigation.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>
